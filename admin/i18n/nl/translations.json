@@ -1,5 +1,5 @@
 {
-    "Instance": "Instantie",
+    "Instance": "Aanleg",
     "config_check_log": "Controleer het ioBroker-logboek om de configuratie na het opslaan te verifieren",
     "display_order": "volgorde",
     "display_order_filename": "Bestandsnaam",
