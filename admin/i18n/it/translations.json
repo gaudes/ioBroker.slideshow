@@ -1,5 +1,5 @@
 {
-    "Instance": "Esempio",
+    "Instance": "Istanza",
     "config_check_log": "Verificare la corretta configurazione dopo aver salvato nel registro di ioBroker",
     "display_order": "sequenza",
     "display_order_filename": "Nome del file",
